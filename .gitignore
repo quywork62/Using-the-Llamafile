@@ -1,12 +1,45 @@
-# -*- conf -*-
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-/o
-/.cosmocc
-/TAGS
-/HTAGS
-/cosmocc
-/perf.data
-/perf.data.old
-/trace.json
+# Model files (too large for GitHub)
+*.llamafile
+*.llamafile.exe
+*.gguf
+*.bin
 
-/*.log
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

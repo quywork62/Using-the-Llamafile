@@ -32,10 +32,23 @@ This project uses the **Gemma 3-1B-IT** model - a text-based language model for 
 
 ### Step 1: Download Model
 
-Download the Gemma model file:
-- `gemma-3-1b-it.llamafile` (1.3GB)
+Download the Gemma model file from HuggingFace:
 
-Place it in your project directory.
+**Option 1: Direct Download**
+```bash
+# Using wget (Linux/Mac)
+wget https://huggingface.co/Mozilla/gemma-3-1b-it-llamafile/resolve/main/gemma-3-1b-it.llamafile
+
+# Using curl (Linux/Mac/Windows)
+curl -L -o gemma-3-1b-it.llamafile https://huggingface.co/Mozilla/gemma-3-1b-it-llamafile/resolve/main/gemma-3-1b-it.llamafile
+```
+
+**Option 2: Manual Download**
+- Visit: https://huggingface.co/Mozilla/gemma-3-1b-it-llamafile
+- Download `gemma-3-1b-it.llamafile` (1.3GB)
+- Place it in your project directory
+
+Note: The model file is NOT included in this repository due to GitHub's 100MB file size limit.
 
 ### Step 2: Setup Python Environment
 
@@ -234,10 +247,23 @@ Dự án này sử dụng mô hình **Gemma 3-1B-IT** - một mô hình ngôn ng
 
 ### Bước 1: Tải Model
 
-Tải file model Gemma:
-- `gemma-3-1b-it.llamafile` (1.3GB)
+Tải file model Gemma từ HuggingFace:
 
-Đặt file vào thư mục dự án.
+**Phương án 1: Tải trực tiếp**
+```bash
+# Dùng wget (Linux/Mac)
+wget https://huggingface.co/Mozilla/gemma-3-1b-it-llamafile/resolve/main/gemma-3-1b-it.llamafile
+
+# Dùng curl (Linux/Mac/Windows)
+curl -L -o gemma-3-1b-it.llamafile https://huggingface.co/Mozilla/gemma-3-1b-it-llamafile/resolve/main/gemma-3-1b-it.llamafile
+```
+
+**Phương án 2: Tải thủ công**
+- Truy cập: https://huggingface.co/Mozilla/gemma-3-1b-it-llamafile
+- Tải `gemma-3-1b-it.llamafile` (1.3GB)
+- Đặt file vào thư mục dự án
+
+Lưu ý: File model KHÔNG được bao gồm trong repository này do giới hạn 100MB của GitHub.
 
 ### Bước 2: Thiết Lập Môi Trường Python
 
@@ -404,16 +430,7 @@ Giao diện web cung cấp:
 | Context Window | 8K tokens |
 | Tốt nhất cho | Chat, hỗ trợ lập trình, tạo văn bản |
 
-## So Sánh Model
 
-| Tính Năng | Gemma 3-1B-IT | LLaVA v1.5-7B-Q4 |
-|-----------|---------------|------------------|
-| Kích thước | 1.3GB | 4.5GB |
-| Khả năng | Chỉ văn bản | Văn bản + Thị giác |
-| Tốc độ | Nhanh | Trung bình |
-| Sử dụng RAM | ~2-3GB | ~6-8GB |
-| Thời gian khởi động | 1-2 phút | 2-3 phút |
-| Tốt nhất cho | Chat, lập trình | Phân tích ảnh |
 
 ## Tài Nguyên Bổ Sung
 
